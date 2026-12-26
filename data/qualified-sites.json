@@ -2142,5 +2142,21 @@
   "automation_score": 1,
   "automation_notes": "DISQUALIFIED: official policy provides no backlinks; product page not indexed until >=1 review. Also gated by LinkedIn company page (>=10 employees), >=100 customers, non-role-based work email.",
   "status": "disqualified"
+ },
+ {
+  "name": "Stepthrough AI Tools Directory",
+  "url": "https://ynteractive.com/content/ai-tools/submit",
+  "category": "ai_directory",
+  "dr_estimate": "44 (Ahrefs DR, Dec 2026)",
+  "link_type": "dofollow",
+  "submission_method": "form + public JSON API (no key)",
+  "cost": "free",
+  "requires_login": "no",
+  "captcha": "none",
+  "review_time": "hand-reviewed; email to contact within 1-2 days; listed after the maker replies",
+  "requirements": "Tool name, URL, contact email, one-line description (max 300 chars), category (23 fixed names); AI tools only; no gambling, crypto or adult",
+  "automation_score": 5,
+  "automation_notes": "Agent-native: POST https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/submit-tool (JSON; dry_run:true validates without storing). OpenAPI https://ynteractive.com/openapi.json; MCP server https://github.com/rbreen983/stepthrough-mcp. The contact email is added to the weekly Maker Notes newsletter (unsubscribe anytime).",
+  "status": "live"
  }
 ]
